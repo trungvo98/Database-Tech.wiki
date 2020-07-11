@@ -15,6 +15,7 @@ Ví dụ : danh sách sinh viên học mỗi học kỳ , gom nhóm sinh viên c
 A secondary indexing chứa danh sách địa chỉ trỏ đến địa chỉ của dữ liệu .Dữ liệu không được lưu trữ theo thứ tự index , thay vào đó nó lưu dữ liệu trong leaf nodes . 
 ![](https://media.geeksforgeeks.org/wp-content/cdn-uploads/gq/2016/07/indexing3.png)\
 **Note:**\
-Khi database thêm một entry vào table nó cũng phải thêm một entry mới vào mỗi index trên table đó , vì vậy chỉ thêm những index với những field có tần suất query cao , không nên index toàn bộ field 
+- Khi database thêm một entry vào table nó cũng phải thêm một entry mới vào mỗi index trên table đó , vì vậy chỉ thêm những index với những field có tần suất query cao , không nên index toàn bộ field \
+- Nếu query chỉ select những field trong bảng index thì query engine không cần tham chiếu tới data node để lấy dữ liệu 
 
  
